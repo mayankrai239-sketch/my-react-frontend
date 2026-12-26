@@ -3,10 +3,14 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import './App.css'
+
+// Calculator ka poora code yahan paste karo
 
 function App() {
+function App() {
   const [count, setCount] = useState(0)
-
+<Calculator />
   return (
     <>
       <section id="center">
