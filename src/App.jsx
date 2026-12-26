@@ -3,17 +3,43 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
-import './App.css'
+function Calculator() {
+  const [a, setA] = useState('')
+  const [b, setB] = useState('')
+  const [result, setResult] = useState(0)
 
-// Calculator ka poora code yahan paste karo
+  return (
+    <div>
+      <h2>My Calculator</h2>
 
-function App() {
+      <input type="number" value={a}
+        onChange={e => setA(e.target.value)}
+        placeholder="First number" />
+
+      <input type="number" value={b}
+        onChange={e => setB(e.target.value)}
+        placeholder="Second number" />
+
+      <button onClick={() => setResult(Number(a) + Number(b))}>+</button>
+      <button onClick={() => setResult(Number(a) - Number(b))}>-</button>
+      <button onClick={() => setResult(Number(a) * Number(b))}>×</button>
+      <button onClick={() => setResult(Number(b) === 0 ? 'Error' : Number(a) / Number(b))}>÷</button>
+
+      <h3>Result: {result}</h3>
+    </div>
+  )
+}
+
+
+
+
 function App() {
   const [count, setCount] = useState(0)
-<Calculator />
+
   return (
     <>
       <section id="center">
+        <Calculator />
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
           <img src={reactLogo} className="framework" alt="React logo" />
